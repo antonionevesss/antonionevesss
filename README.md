@@ -1,9 +1,5 @@
 # Hi there, I'm António Neves! 👋
 
-<div align="center">
-  <img src="https://avatars.githubusercontent.com/u/66961515?v=4" width="150" height="150" style="border-radius: 50%;" alt="António Neves"/>
-</div>
-
 ## 🌟 About Me
 
 🏃‍♂️ **"Small disciplines repeated with consistency every day lead to great achievements"**
