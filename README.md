@@ -4,30 +4,33 @@
 
 🏃‍♂️ **"Small disciplines repeated with consistency every day lead to great achievements"**
 
-I'm a passionate **Data Scientist** and recent graduate from the **University of Coimbra** 🎓, Portugal 🇵🇹. I believe in the power of data-driven insights and continuous learning to solve real-world problems.
+I'm a passionate **Data Scientist and Engineer** with a degree in **Data Science and Engineering** from the **University of Coimbra** 🎓, Portugal 🇵🇹. I believe in combining engineering principles with data-driven insights to solve complex real-world problems.
 
 - 🌍 **Location:** Coimbra, Portugal
-- 🎓 **Education:** Data Science Graduate - University of Coimbra
+- 🎓 **Education:** B.Sc. in Data Science and Engineering - University of Coimbra
 - 💭 **Philosophy:** "If you want a thing done well, do it yourself."
-- 🎯 **Focus:** Machine Learning, Data Analysis & Statistical Modeling
+- 🎯 **Focus:** Machine Learning, Data Engineering & Statistical Modeling
 - 📈 **GitHub Stats:** Pull Shark Achievement Holder 🦈
 
 ## 🛠️ Technologies & Tools
 
 ```text
 🔧 Languages & Frameworks
-├── Python (Pandas, NumPy, Scikit-learn)
-├── R (Statistical Analysis)
-├── SQL (Data Querying)
-├── JavaScript (Data Visualization)
+├── Python (Pandas, NumPy, Scikit-learn, TensorFlow)
+├── R (Statistical Analysis & Modeling)
+├── SQL (Database Management & Querying)
+├── JavaScript (Data Visualization & Web Development)
+├── Java (Software Engineering)
 └── Git/GitHub (Version Control)
 
-📊 Data Science Specializations
-├── Machine Learning & AI
-├── Statistical Analysis & Modeling
-├── Data Visualization (Matplotlib, Seaborn, Plotly)
-├── Big Data Processing
-└── Predictive Analytics
+📊 Data Science & Engineering Specializations
+├── Machine Learning & Artificial Intelligence
+├── Data Engineering & Pipeline Development
+├── Statistical Analysis & Mathematical Modeling
+├── Data Visualization (Matplotlib, Seaborn, Plotly, D3.js)
+├── Big Data Processing (Spark, Hadoop)
+├── Software Engineering Principles
+└── Database Design & Optimization
 ```
 
 ## 📊 GitHub Statistics
@@ -48,15 +51,15 @@ Exploring various data science projects including machine learning models, stati
 **Tech Stack:** `Python` `R` `SQL` `Machine Learning` `Data Visualization`
 
 ### 🎓 University Projects
-Academic projects completed during my Data Science degree at University of Coimbra, covering topics in statistics, machine learning, and computational analysis.
+Academic projects completed during my Data Science and Engineering degree at University of Coimbra, covering software engineering, machine learning systems, data pipelines, and statistical analysis.
 
-**Tech Stack:** `Python` `R` `Statistical Modeling` `Research Methods`
+**Tech Stack:** `Python` `R` `Java` `SQL` `Machine Learning` `Software Engineering`
 
 ---
 
 ## 🤝 Let's Connect!
 
-I'm always interested in collaborating on exciting projects and meeting fellow developers!
+I'm always interested in collaborating on exciting projects and meeting fellow data scientists and engineers!
 
 <div align="center">
   
