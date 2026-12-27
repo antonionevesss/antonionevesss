@@ -8,12 +8,12 @@
   <br />
 
   <a href="https://github.com/antonionevesss">
-    <img src="https://img.shields.io/github/followers/antonionevesss?label=Followers&style=flat-square&color=0284c7&labelColor=0f172a" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/followers/antonionevesss?label=Followers&style=flat-square&color=d3ae6e&labelColor=101010" alt="GitHub Followers" />
   </a>
   <a href="https://github.com/antonionevesss?tab=repositories">
-    <img src="https://img.shields.io/github/stars/antonionevesss?label=Stars&style=flat-square&color=4f46e5&labelColor=0f172a" alt="GitHub Stars" />
+    <img src="https://img.shields.io/github/stars/antonionevesss?label=Stars&style=flat-square&color=333333&labelColor=101010" alt="GitHub Stars" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=antonionevesss&color=0284c7&labelColor=0f172a&style=flat-square&label=Profile+Views" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=antonionevesss&color=d3ae6e&labelColor=101010&style=flat-square&label=Profile+Views" alt="Profile Views" />
 </div>
 
 ---
@@ -81,14 +81,14 @@ I'm **António Neves**, a **Data Scientist & Engineer** with a B.Sc. in **Data S
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=antonionevesss&show_icons=true&bg_color=0f172a&border_color=334155&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=antonionevesss&show_icons=true&bg_color=f8fafc&border_color=cbd5e1&title_color=0284c7&icon_color=4f46e5&text_color=334155" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=antonionevesss&show_icons=true&bg_color=0f172a&border_color=334155&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1" alt="António's GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=antonionevesss&show_icons=true&bg_color=101010&border_color=333333&title_color=d3ae6e&icon_color=d3ae6e&text_color=e5e5e5" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=antonionevesss&show_icons=true&bg_color=fafafa&border_color=e4e4e7&title_color=8f6e38&icon_color=8f6e38&text_color=171717" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=antonionevesss&show_icons=true&bg_color=101010&border_color=333333&title_color=d3ae6e&icon_color=d3ae6e&text_color=e5e5e5" alt="António's GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=antonionevesss&background=0F172A&border=334155&stroke=334155&ring=38BDF8&fire=818CF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=antonionevesss&background=F8FAFC&border=CBD5E1&stroke=CBD5E1&ring=0284C7&fire=4F46E5&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0284C7&sideLabels=475569&dates=64748B" />
-    <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=antonionevesss&background=0F172A&border=334155&stroke=334155&ring=38BDF8&fire=818CF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B" alt="António's GitHub Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=antonionevesss&background=101010&border=333333&stroke=333333&ring=D3AE6E&fire=D3AE6E&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D3AE6E&sideLabels=A3A3A3&dates=737373" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=antonionevesss&background=FAFAFA&border=E4E4E7&stroke=E4E4E7&ring=8F6E38&fire=8F6E38&currStreakNum=171717&sideNums=171717&currStreakLabel=8F6E38&sideLabels=666666&dates=666666" />
+    <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=antonionevesss&background=101010&border=333333&stroke=333333&ring=D3AE6E&fire=D3AE6E&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D3AE6E&sideLabels=A3A3A3&dates=737373" alt="António's GitHub Streak" />
   </picture>
 </div>
 
